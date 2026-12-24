@@ -1,7 +1,7 @@
 # Солнечная система
 Готовые версии приложения для Android. Приложение само находит здесь новые версии (`version.json`).
 
-**[Скачать 0.8.0](https://raw.githubusercontent.com/lamer486/SolarSystem-Releases/apk/SolarSystem-0.8.0.apk)** (Android, Vulkan)
+**[Скачать 0.8.1](https://raw.githubusercontent.com/lamer486/SolarSystem-Releases/apk/SolarSystem-0.8.1.apk)** (Android, Vulkan)
 
 Некоммерческий проект. Использованы:
 - карты планет и лун, кольца, каталог звёзд — [CelestiaContent](https://github.com/CelestiaProject/CelestiaContent) (в основном снимки NASA/JPL/USGS; лицензии у файлов разные, см. репозиторий);
