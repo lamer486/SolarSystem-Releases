@@ -1,0 +1,13 @@
+name: release
+on: {push: {branches: [parts]}}
+permissions: {contents: write}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Собрать APK из частей, сверить и выложить
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          N=$(cat NAME); F="SolarSystem-$N.apk"; cat part.* > "$F"; echo "$(cat SHA256)  $F" | sha256sum -c -
+          gh release view "v$N" >/dev/null 2>&1 && gh release upload "v$N" "$F" --clobber || gh release create "v$N" "$F" --target main --title "$N" --notes "Солнечная система $N"
